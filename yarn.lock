@@ -384,12 +384,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"flow-bin@npm:^0.314.0":
-  version: 0.314.0
-  resolution: "flow-bin@npm:0.314.0"
+"flow-bin@npm:^0.316.0":
+  version: 0.316.0
+  resolution: "flow-bin@npm:0.316.0"
   bin:
     flow: cli.js
-  checksum: 10c0/7050ec0f89fd02af8dda3cd606aeb904c70ddb042615f73b709dfc21b8d1292c592ad8dbbb7d7bb2e617d6058b7fecc42e8cbee8a19fb0fa4aeca4c8e8833bd2
+  checksum: 10c0/28428f43e2e654940c748261c59c3cee0b5f97b7f9a3f017c240e1b37ff3d5d7027802283e33b472fbdca1cab6d96592c50c88045f56891b322aa014a6c43be9
   languageName: node
   linkType: hard
 
@@ -401,7 +401,7 @@ __metadata:
     "@babel/plugin-transform-modules-commonjs": "npm:^7.28.6"
     "@babel/preset-flow": "npm:^7.27.1"
     babel-plugin-syntax-hermes-parser: "npm:^0.36.1"
-    flow-bin: "npm:^0.314.0"
+    flow-bin: "npm:^0.316.0"
     happy-dom: "npm:^20.9.0"
     react: "npm:^19.2.6"
     react-dom: "npm:^19.2.6"
